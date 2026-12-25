@@ -6,11 +6,11 @@
 
 **集成电路工程技术 (IC Engineering) × 大模型应用 (LLM & RAG Systems)**
 
-Building grounded AI tools, interactive semiconductor simulators, and zero-bloat engineering web apps.
+Building grounded AI tools, browser HDL/EDA simulators, and zero-bloat engineering web apps — from mask layouts to tokens.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-faertong123.github.io-f97316?style=flat-square&logo=githubpages&logoColor=white)](https://faertong123.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-faertong123-1b1815?style=flat-square&logo=github&logoColor=f97316)](https://github.com/faertong123)
-[![Focus](https://img.shields.io/badge/Focus-IC_%C3%97_AI-38bdf8?style=flat-square)](#featured-projects)
+[![Focus](https://img.shields.io/badge/Focus-IC_%C3%97_EDA_%C3%97_AI-38bdf8?style=flat-square)](#featured-projects)
 [![License](https://img.shields.io/badge/License-MITNC--1.0-f97316?style=flat-square)](LICENSE)
 
 </div>
@@ -20,13 +20,13 @@ Building grounded AI tools, interactive semiconductor simulators, and zero-bloat
 ## ⚡ About Me
 
 - 🎓 **Major**: Integrated Circuit Engineering Technology (集成电路工程技术)
-- 🔬 **Interests**: Semiconductor device physics, CMOS wafer fabrication, Retrieval-Augmented Generation (RAG), edge-deployed web apps
-- 🌐 **Personal Site**: [https://faertong123.github.io/](https://faertong123.github.io/)
-- 📜 **Open-Source Philosophy**: Sharing openly under **MITNC-1.0** (`Copyright (c) 2026 faertong123`)
+- 🔬 **Interests**: Semiconductor device physics, CMOS mask layout & DRC, Verilog HDL, Retrieval-Augmented Generation (RAG), edge-deployed web apps
+- 🌐 **Personal Portfolio**: [https://faertong123.github.io/](https://faertong123.github.io/)
+- 📜 **Open-Source Philosophy**: Everything shipped cleanly under **MITNC-1.0** (`Copyright (c) 2026 faertong123`)
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Projects (6-Piece Ecosystem)
 
 <table>
   <tr>
@@ -34,21 +34,39 @@ Building grounded AI tools, interactive semiconductor simulators, and zero-bloat
       <h3><a href="https://faertong123.github.io/">🌐 faertong123.github.io</a></h3>
       <p><strong>极客个人工程主页（Warm Obsidian × Copper-Orange）</strong></p>
       <ul>
-        <li>Interactive silicon trace pulse <code>&lt;canvas&gt;</code> &amp; circular View Transition theme toggle</li>
-        <li>Built-in geek terminal (<code>whoami</code>, <code>ls projects</code>, <code>skills</code>)</li>
-        <li>Auto-deployed via GitHub Actions to GitHub Pages</li>
+        <li>Silicon pulse <code>&lt;canvas&gt;</code> backdrop + circular View Transition theme toggle</li>
+        <li>Interactive geek terminal (<code>whoami</code>, <code>ls projects</code>, <code>skills</code>)</li>
       </ul>
-      <p><a href="https://faertong123.github.io/"><strong>→ Visit Portfolio</strong></a> · <a href="https://github.com/faertong123/faertong123.github.io">Source</a></p>
+      <p><a href="https://faertong123.github.io/"><strong>→ Visit Site</strong></a> · <a href="https://github.com/faertong123/faertong123.github.io">Source</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/faertong123/ic-rag-workbench">🧠 ic-rag-workbench (v2.1)</a></h3>
+      <h3><a href="https://github.com/faertong123/ic-rag-workbench">🧠 ic-rag-workbench (v3.0)</a></h3>
       <p><strong>可溯源集成电路课程 RAG 知识库问答工作台</strong></p>
       <ul>
-        <li>Dual runtime: <strong>FastAPI</strong> local backend + <strong>Cloudflare Workers BYOK</strong> edge mode</li>
-        <li>Multi-turn retrieval, thinking-level control, citation evidence &amp; Markdown export</li>
-        <li>23-node IC knowledge graph, offline/AI quiz notebook &amp; slide deck</li>
+        <li><strong>10 IC docs (62 chunks)</strong>, 20-Q eval gate, real <strong>KaTeX</strong> formula rendering</li>
+        <li><strong>45-node knowledge graph</strong>, <strong>30 offline MCQs</strong>, FastAPI + Workers BYOK</li>
       </ul>
       <p><a href="https://github.com/faertong123/ic-rag-workbench"><strong>→ Source Repo</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://faertong123.github.io/verilog-playground/">📟 verilog-playground (v1.0)</a></h3>
+      <p><strong>浏览器端 Verilog HDL 仿真与波形分析器</strong></p>
+      <ul>
+        <li>Hand-written TS lexer/parser/simulator (blocking <code>=</code> vs non-blocking <code>&lt;=</code>)</li>
+        <li>6 presets (ALU, Traffic FSM, UART TX, PWM, LFSR, Fib) + <code>.vcd</code> export</li>
+      </ul>
+      <p><a href="https://faertong123.github.io/verilog-playground/"><strong>→ Live Demo</strong></a> · <a href="https://github.com/faertong123/verilog-playground">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://faertong123.github.io/chip-layout-studio/">🟩 chip-layout-studio (v1.0)</a></h3>
+      <p><strong>网页版 CMOS 标准单元版图编辑器与实时 DRC</strong></p>
+      <ul>
+        <li>6 mask layers, live <strong>DRC-01..06</strong> checks, PMOS/NMOS extractor &amp; SVG export</li>
+        <li>INV / NAND2 / NOR2 clean cells + <strong>2.5D isometric silicon stack view</strong></li>
+      </ul>
+      <p><a href="https://faertong123.github.io/chip-layout-studio/"><strong>→ Live Demo</strong></a> · <a href="https://github.com/faertong123/chip-layout-studio">Source</a></p>
     </td>
   </tr>
   <tr>
@@ -56,9 +74,8 @@ Building grounded AI tools, interactive semiconductor simulators, and zero-bloat
       <h3><a href="https://faertong123.github.io/ic-physics-lab/">⚡ ic-physics-lab (v2.0)</a></h3>
       <p><strong>交互式集成电路物理、工艺与时序仿真实验室</strong></p>
       <ul>
-        <li>PN junction carrier drift, <strong>MOSFET pinch-off family curves</strong> &amp; CMOS VTC</li>
-        <li>8-step wafer fabrication cross-section &amp; logic gate truth tables</li>
-        <li><strong>Multi-channel timing waveform analyzer</strong> (DFF/TFF/Counter/Shift Reg)</li>
+        <li>PN junction drift, <strong>MOSFET pinch-off curves</strong>, CMOS VTC &amp; 8-step fab</li>
+        <li>Logic gate truth tables + multi-channel rising-edge timing waveform analyzer</li>
       </ul>
       <p><a href="https://faertong123.github.io/ic-physics-lab/"><strong>→ Live Demo</strong></a> · <a href="https://github.com/faertong123/ic-physics-lab">Source</a></p>
     </td>
@@ -66,9 +83,8 @@ Building grounded AI tools, interactive semiconductor simulators, and zero-bloat
       <h3><a href="https://faertong123.github.io/silicon-atlas/">🧭 silicon-atlas (v1.0)</a></h3>
       <p><strong>集成电路引脚图谱与工科交互计算器</strong></p>
       <ul>
-        <li>Interactive DIP pinouts: <code>74HC00/04/74/138/595</code> &amp; <code>NE555</code></li>
-        <li>4/5-band resistor decoder, RC Bode plot, voltage divider &amp; LED limiter</li>
-        <li><strong>IEEE-754 float32 bit flipper</strong> &amp; <code>10 µm → 2 nm GAA</code> process timeline</li>
+        <li>DIP pinouts (<code>74HC00/04/74/138/595</code>, <code>NE555</code>) &amp; 4/5-band resistors</li>
+        <li>RC Bode plot, <strong>IEEE-754 float32 flipper</strong> &amp; <code>10 µm → 2 nm GAA</code> timeline</li>
       </ul>
       <p><a href="https://faertong123.github.io/silicon-atlas/"><strong>→ Live Demo</strong></a> · <a href="https://github.com/faertong123/silicon-atlas">Source</a></p>
     </td>
