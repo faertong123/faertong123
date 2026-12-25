@@ -57,7 +57,7 @@ Building grounded AI tools, browser HDL/EDA simulators, and zero-bloat engineeri
         <li>Two-pass RV32I assembler, <code>EX→EX</code> / <code>MEM→EX</code> forwarding toggle &amp; CPI comparison</li>
         <li>Load-Use stalls, branch flush, space-time Gantt &amp; 5 presets (18/18 tests)</li>
       </ul>
-      <p><a href="https://faertong123.github.io/riscv-pipeline-lab/"><strong>→ Launch App</strong></a> · <a href="https://github.com/faertong123/riscv-pipeline-lab">Source</a></p>
+      <p><a href="https://faertong123.github.io/riscv-pipeline-lab/"><strong>→ Live Demo</strong></a> · <a href="https://github.com/faertong123/riscv-pipeline-lab">Source</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://faertong123.github.io/verilog-playground/">📟 verilog-playground (v1.0)</a></h3>
@@ -66,7 +66,7 @@ Building grounded AI tools, browser HDL/EDA simulators, and zero-bloat engineeri
         <li>Hand-written TS lexer/parser/simulator (blocking <code>=</code> vs non-blocking <code>&lt;=</code>)</li>
         <li>6 presets (ALU, Traffic FSM, UART TX, PWM, LFSR, Fib) + <code>.vcd</code> export</li>
       </ul>
-      <p><a href="https://faertong123.github.io/verilog-playground/"><strong>→ Launch App</strong></a> · <a href="https://github.com/faertong123/verilog-playground">Source</a></p>
+      <p><a href="https://faertong123.github.io/verilog-playground/"><strong>→ Live Demo</strong></a> · <a href="https://github.com/faertong123/verilog-playground">Source</a></p>
     </td>
   </tr>
   <tr>
@@ -77,7 +77,7 @@ Building grounded AI tools, browser HDL/EDA simulators, and zero-bloat engineeri
         <li>6 mask layers, live <strong>DRC-01..06</strong> checks, PMOS/NMOS extractor &amp; SVG export</li>
         <li>INV / NAND2 / NOR2 clean cells + <strong>2.5D isometric silicon stack view</strong></li>
       </ul>
-      <p><a href="https://faertong123.github.io/chip-layout-studio/"><strong>→ Launch App</strong></a> · <a href="https://github.com/faertong123/chip-layout-studio">Source</a></p>
+      <p><a href="https://faertong123.github.io/chip-layout-studio/"><strong>→ Live Demo</strong></a> · <a href="https://github.com/faertong123/chip-layout-studio">Source</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://faertong123.github.io/ic-physics-lab/">⚡ ic-physics-lab (v2.0)</a></h3>
@@ -86,7 +86,7 @@ Building grounded AI tools, browser HDL/EDA simulators, and zero-bloat engineeri
         <li>PN junction drift, <strong>MOSFET pinch-off curves</strong>, CMOS VTC &amp; 8-step fab</li>
         <li>Logic gate truth tables + multi-channel rising-edge timing waveform analyzer</li>
       </ul>
-      <p><a href="https://faertong123.github.io/ic-physics-lab/"><strong>→ Launch App</strong></a> · <a href="https://github.com/faertong123/ic-physics-lab">Source</a></p>
+      <p><a href="https://faertong123.github.io/ic-physics-lab/"><strong>→ Live Demo</strong></a> · <a href="https://github.com/faertong123/ic-physics-lab">Source</a></p>
     </td>
   </tr>
   <tr>
@@ -97,7 +97,7 @@ Building grounded AI tools, browser HDL/EDA simulators, and zero-bloat engineeri
         <li>DIP pinouts (<code>74HC00/04/74/138/595</code>, <code>NE555</code>) &amp; 4/5-band resistors</li>
         <li>RC Bode plot, <strong>IEEE-754 float32 flipper</strong> &amp; <code>10 µm → 2 nm GAA</code> timeline</li>
       </ul>
-      <p><a href="https://faertong123.github.io/silicon-atlas/"><strong>→ Launch App</strong></a> · <a href="https://github.com/faertong123/silicon-atlas">Source</a></p>
+      <p><a href="https://faertong123.github.io/silicon-atlas/"><strong>→ Live Demo</strong></a> · <a href="https://github.com/faertong123/silicon-atlas">Source</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>📜 Unified Standards</h3>
