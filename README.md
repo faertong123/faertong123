@@ -46,7 +46,7 @@ Building grounded AI tools, browser HDL/EDA simulators, and zero-bloat engineeri
         <li><strong>10 IC docs (62 chunks)</strong>, 20-Q eval gate, real <strong>KaTeX</strong> formula rendering</li>
         <li><strong>45-node knowledge graph</strong>, <strong>30 offline MCQs</strong>, Static Web + Workers + FastAPI</li>
       </ul>
-      <p><a href="https://021491.xyz/"><strong>→ Launch App</strong></a> · <a href="https://github.com/faertong123/ic-rag-workbench">Source</a></p>
+      <p><a href="https://021491.xyz/"><strong>→ Visit Site</strong></a> · <a href="https://github.com/faertong123/ic-rag-workbench">Source</a></p>
     </td>
   </tr>
   <tr>
