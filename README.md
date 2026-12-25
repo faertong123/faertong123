@@ -40,13 +40,13 @@ Building grounded AI tools, browser HDL/EDA simulators, and zero-bloat engineeri
       <p><a href="https://faertong123.github.io/"><strong>→ Visit Site</strong></a> · <a href="https://github.com/faertong123/faertong123.github.io">Source</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://faertong123.github.io/ic-rag-workbench/">🧠 ic-rag-workbench (v3.0)</a></h3>
+      <h3><a href="https://021491.xyz/">🧠 ic-rag-workbench (v3.0)</a></h3>
       <p><strong>可溯源集成电路课程 RAG 知识库问答工作台</strong></p>
       <ul>
         <li><strong>10 IC docs (62 chunks)</strong>, 20-Q eval gate, real <strong>KaTeX</strong> formula rendering</li>
         <li><strong>45-node knowledge graph</strong>, <strong>30 offline MCQs</strong>, Static Web + Workers + FastAPI</li>
       </ul>
-      <p><a href="https://faertong123.github.io/ic-rag-workbench/"><strong>→ Launch App</strong></a> · <a href="https://github.com/faertong123/ic-rag-workbench">Source</a></p>
+      <p><a href="https://021491.xyz/"><strong>→ Launch App</strong></a> · <a href="https://github.com/faertong123/ic-rag-workbench">Source</a></p>
     </td>
   </tr>
   <tr>
