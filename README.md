@@ -26,7 +26,7 @@ Building grounded AI tools, browser HDL/EDA simulators, and zero-bloat engineeri
 
 ---
 
-## 🚀 Featured Projects (6-Piece Ecosystem)
+## 🚀 Featured Projects (7-Piece Ecosystem)
 
 <table>
   <tr>
@@ -40,16 +40,25 @@ Building grounded AI tools, browser HDL/EDA simulators, and zero-bloat engineeri
       <p><a href="https://faertong123.github.io/"><strong>→ Visit Site</strong></a> · <a href="https://github.com/faertong123/faertong123.github.io">Source</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/faertong123/ic-rag-workbench">🧠 ic-rag-workbench (v3.0)</a></h3>
+      <h3><a href="https://faertong123.github.io/ic-rag-workbench/">🧠 ic-rag-workbench (v3.0)</a></h3>
       <p><strong>可溯源集成电路课程 RAG 知识库问答工作台</strong></p>
       <ul>
         <li><strong>10 IC docs (62 chunks)</strong>, 20-Q eval gate, real <strong>KaTeX</strong> formula rendering</li>
-        <li><strong>45-node knowledge graph</strong>, <strong>30 offline MCQs</strong>, FastAPI + Workers BYOK</li>
+        <li><strong>45-node knowledge graph</strong>, <strong>30 offline MCQs</strong>, Static Web + Workers + FastAPI</li>
       </ul>
-      <p><a href="https://github.com/faertong123/ic-rag-workbench"><strong>→ Source Repo</strong></a></p>
+      <p><a href="https://faertong123.github.io/ic-rag-workbench/"><strong>→ Launch App</strong></a> · <a href="https://github.com/faertong123/ic-rag-workbench">Source</a></p>
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://faertong123.github.io/riscv-pipeline-lab/">🧩 riscv-pipeline-lab (v1.0)</a></h3>
+      <p><strong>浏览器端 RV32I 五级流水线 CPU 仿真器</strong></p>
+      <ul>
+        <li>Two-pass RV32I assembler, <code>EX→EX</code> / <code>MEM→EX</code> forwarding toggle &amp; CPI comparison</li>
+        <li>Load-Use stalls, branch flush, space-time Gantt &amp; 5 presets (18/18 tests)</li>
+      </ul>
+      <p><a href="https://faertong123.github.io/riscv-pipeline-lab/"><strong>→ Launch App</strong></a> · <a href="https://github.com/faertong123/riscv-pipeline-lab">Source</a></p>
+    </td>
     <td width="50%" valign="top">
       <h3><a href="https://faertong123.github.io/verilog-playground/">📟 verilog-playground (v1.0)</a></h3>
       <p><strong>浏览器端 Verilog HDL 仿真与波形分析器</strong></p>
@@ -57,8 +66,10 @@ Building grounded AI tools, browser HDL/EDA simulators, and zero-bloat engineeri
         <li>Hand-written TS lexer/parser/simulator (blocking <code>=</code> vs non-blocking <code>&lt;=</code>)</li>
         <li>6 presets (ALU, Traffic FSM, UART TX, PWM, LFSR, Fib) + <code>.vcd</code> export</li>
       </ul>
-      <p><a href="https://faertong123.github.io/verilog-playground/"><strong>→ Live Demo</strong></a> · <a href="https://github.com/faertong123/verilog-playground">Source</a></p>
+      <p><a href="https://faertong123.github.io/verilog-playground/"><strong>→ Launch App</strong></a> · <a href="https://github.com/faertong123/verilog-playground">Source</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://faertong123.github.io/chip-layout-studio/">🟩 chip-layout-studio (v1.0)</a></h3>
       <p><strong>网页版 CMOS 标准单元版图编辑器与实时 DRC</strong></p>
@@ -66,10 +77,8 @@ Building grounded AI tools, browser HDL/EDA simulators, and zero-bloat engineeri
         <li>6 mask layers, live <strong>DRC-01..06</strong> checks, PMOS/NMOS extractor &amp; SVG export</li>
         <li>INV / NAND2 / NOR2 clean cells + <strong>2.5D isometric silicon stack view</strong></li>
       </ul>
-      <p><a href="https://faertong123.github.io/chip-layout-studio/"><strong>→ Live Demo</strong></a> · <a href="https://github.com/faertong123/chip-layout-studio">Source</a></p>
+      <p><a href="https://faertong123.github.io/chip-layout-studio/"><strong>→ Launch App</strong></a> · <a href="https://github.com/faertong123/chip-layout-studio">Source</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://faertong123.github.io/ic-physics-lab/">⚡ ic-physics-lab (v2.0)</a></h3>
       <p><strong>交互式集成电路物理、工艺与时序仿真实验室</strong></p>
@@ -77,8 +86,10 @@ Building grounded AI tools, browser HDL/EDA simulators, and zero-bloat engineeri
         <li>PN junction drift, <strong>MOSFET pinch-off curves</strong>, CMOS VTC &amp; 8-step fab</li>
         <li>Logic gate truth tables + multi-channel rising-edge timing waveform analyzer</li>
       </ul>
-      <p><a href="https://faertong123.github.io/ic-physics-lab/"><strong>→ Live Demo</strong></a> · <a href="https://github.com/faertong123/ic-physics-lab">Source</a></p>
+      <p><a href="https://faertong123.github.io/ic-physics-lab/"><strong>→ Launch App</strong></a> · <a href="https://github.com/faertong123/ic-physics-lab">Source</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://faertong123.github.io/silicon-atlas/">🧭 silicon-atlas (v1.0)</a></h3>
       <p><strong>集成电路引脚图谱与工科交互计算器</strong></p>
@@ -86,7 +97,16 @@ Building grounded AI tools, browser HDL/EDA simulators, and zero-bloat engineeri
         <li>DIP pinouts (<code>74HC00/04/74/138/595</code>, <code>NE555</code>) &amp; 4/5-band resistors</li>
         <li>RC Bode plot, <strong>IEEE-754 float32 flipper</strong> &amp; <code>10 µm → 2 nm GAA</code> timeline</li>
       </ul>
-      <p><a href="https://faertong123.github.io/silicon-atlas/"><strong>→ Live Demo</strong></a> · <a href="https://github.com/faertong123/silicon-atlas">Source</a></p>
+      <p><a href="https://faertong123.github.io/silicon-atlas/"><strong>→ Launch App</strong></a> · <a href="https://github.com/faertong123/silicon-atlas">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📜 Unified Standards</h3>
+      <p><strong>统一工程与开源规范</strong></p>
+      <ul>
+        <li>Warm Obsidian Dark + Copper-Orange theme &amp; unified avatar favicon</li>
+        <li>Automated CI/CD + GitHub Pages + <strong>113 unit tests</strong> (25 pytest + 88 Node TS)</li>
+      </ul>
+      <p><a href="https://github.com/faertong123?tab=repositories"><strong>→ All Repositories</strong></a></p>
     </td>
   </tr>
 </table>
