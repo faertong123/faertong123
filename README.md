@@ -6,11 +6,12 @@
 
 **集成电路工程技术 (IC Engineering) × 大模型应用 (LLM & RAG Systems)**
 
-Building grounded AI tools and interactive physics simulators from transistors to tokens.
+Building grounded AI tools, interactive semiconductor simulators, and zero-bloat engineering web apps.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-faertong123.github.io-f97316?style=flat-square&logo=githubpages&logoColor=white)](https://faertong123.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-faertong123-1b1815?style=flat-square&logo=github&logoColor=f97316)](https://github.com/faertong123)
-[![Focus](https://img.shields.io/badge/Focus-IC_%C3%97_AI-f97316?style=flat-square)](#featured-projects)
-[![License](https://img.shields.io/badge/License-MITNC--1.0-38bdf8?style=flat-square)](LICENSE)
+[![Focus](https://img.shields.io/badge/Focus-IC_%C3%97_AI-38bdf8?style=flat-square)](#featured-projects)
+[![License](https://img.shields.io/badge/License-MITNC--1.0-f97316?style=flat-square)](LICENSE)
 
 </div>
 
@@ -20,7 +21,7 @@ Building grounded AI tools and interactive physics simulators from transistors t
 
 - 🎓 **Major**: Integrated Circuit Engineering Technology (集成电路工程技术)
 - 🔬 **Interests**: Semiconductor device physics, CMOS wafer fabrication, Retrieval-Augmented Generation (RAG), edge-deployed web apps
-- 🛠️ **Building**: Practical, open-source coursework tools with clean UI, strict citation grounding, and zero lock-in
+- 🌐 **Personal Site**: [https://faertong123.github.io/](https://faertong123.github.io/)
 - 📜 **Open-Source Philosophy**: Sharing openly under **MITNC-1.0** (`Copyright (c) 2026 faertong123`)
 
 ---
@@ -30,34 +31,46 @@ Building grounded AI tools and interactive physics simulators from transistors t
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/faertong123/ic-rag-workbench">🧠 ic-rag-workbench</a></h3>
-      <p><strong>可溯源集成电路课程 RAG 知识库问答工作台 (v2.0)</strong></p>
+      <h3><a href="https://faertong123.github.io/">🌐 faertong123.github.io</a></h3>
+      <p><strong>极客个人工程主页（Warm Obsidian × Copper-Orange）</strong></p>
       <ul>
-        <li>Dual runtime: <strong>FastAPI</strong> local backend + <strong>Cloudflare Workers BYOK</strong> edge mode</li>
-        <li>Multi-turn retrieval context, thinking-level control, citation evidence panel</li>
-        <li>Interactive 23-node IC knowledge graph, offline + AI quiz notebook &amp; slide deck</li>
+        <li>Interactive silicon trace pulse <code>&lt;canvas&gt;</code> &amp; circular View Transition theme toggle</li>
+        <li>Built-in geek terminal (<code>whoami</code>, <code>ls projects</code>, <code>skills</code>)</li>
+        <li>Auto-deployed via GitHub Actions to GitHub Pages</li>
       </ul>
-      <p>
-        <img src="https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=111" alt="React" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
-        <img src="https://img.shields.io/badge/MITNC--1.0-f97316?style=flat-square" alt="MITNC-1.0" />
-      </p>
+      <p><a href="https://faertong123.github.io/"><strong>→ Visit Portfolio</strong></a> · <a href="https://github.com/faertong123/faertong123.github.io">Source</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/faertong123/ic-physics-lab">⚡ ic-physics-lab</a></h3>
-      <p><strong>交互式集成电路物理与工艺仿真实验室</strong></p>
+      <h3><a href="https://github.com/faertong123/ic-rag-workbench">🧠 ic-rag-workbench (v2.1)</a></h3>
+      <p><strong>可溯源集成电路课程 RAG 知识库问答工作台</strong></p>
       <ul>
-        <li>60 fps <code>&lt;canvas&gt;</code> PN junction carrier drift + Shockley <code>I-V</code> plot</li>
-        <li>CMOS inverter VTC &amp; crowbar <code>I<sub>DD</sub></code> solver via KCL bisection</li>
-        <li>8-step wafer fabrication cross-section animator &amp; interactive digital logic bench</li>
+        <li>Dual runtime: <strong>FastAPI</strong> local backend + <strong>Cloudflare Workers BYOK</strong> edge mode</li>
+        <li>Multi-turn retrieval, thinking-level control, citation evidence &amp; Markdown export</li>
+        <li>23-node IC knowledge graph, offline/AI quiz notebook &amp; slide deck</li>
       </ul>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Vite-6-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-        <img src="https://img.shields.io/badge/Canvas_2D-f97316?style=flat-square" alt="Canvas 2D" />
-        <img src="https://img.shields.io/badge/MITNC--1.0-f97316?style=flat-square" alt="MITNC-1.0" />
-      </p>
+      <p><a href="https://github.com/faertong123/ic-rag-workbench"><strong>→ Source Repo</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://faertong123.github.io/ic-physics-lab/">⚡ ic-physics-lab (v2.0)</a></h3>
+      <p><strong>交互式集成电路物理、工艺与时序仿真实验室</strong></p>
+      <ul>
+        <li>PN junction carrier drift, <strong>MOSFET pinch-off family curves</strong> &amp; CMOS VTC</li>
+        <li>8-step wafer fabrication cross-section &amp; logic gate truth tables</li>
+        <li><strong>Multi-channel timing waveform analyzer</strong> (DFF/TFF/Counter/Shift Reg)</li>
+      </ul>
+      <p><a href="https://faertong123.github.io/ic-physics-lab/"><strong>→ Live Demo</strong></a> · <a href="https://github.com/faertong123/ic-physics-lab">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://faertong123.github.io/silicon-atlas/">🧭 silicon-atlas (v1.0)</a></h3>
+      <p><strong>集成电路引脚图谱与工科交互计算器</strong></p>
+      <ul>
+        <li>Interactive DIP pinouts: <code>74HC00/04/74/138/595</code> &amp; <code>NE555</code></li>
+        <li>4/5-band resistor decoder, RC Bode plot, voltage divider &amp; LED limiter</li>
+        <li><strong>IEEE-754 float32 bit flipper</strong> &amp; <code>10 µm → 2 nm GAA</code> process timeline</li>
+      </ul>
+      <p><a href="https://faertong123.github.io/silicon-atlas/"><strong>→ Live Demo</strong></a> · <a href="https://github.com/faertong123/silicon-atlas">Source</a></p>
     </td>
   </tr>
 </table>
@@ -73,8 +86,8 @@ Building grounded AI tools and interactive physics simulators from transistors t
   <img src="https://img.shields.io/badge/Vite-1b1815?style=for-the-badge&logo=vite&logoColor=f97316" alt="Vite" />
   <img src="https://img.shields.io/badge/FastAPI-1b1815?style=for-the-badge&logo=fastapi&logoColor=34d399" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Cloudflare_Workers-1b1815?style=for-the-badge&logo=cloudflareworkers&logoColor=f97316" alt="Cloudflare Workers" />
-  <img src="https://img.shields.io/badge/Node.js-1b1815?style=for-the-badge&logo=nodedotjs&logoColor=34d399" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Git-1b1815?style=for-the-badge&logo=git&logoColor=f97316" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-1b1815?style=for-the-badge&logo=githubactions&logoColor=38bdf8" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/GitHub_Pages-1b1815?style=for-the-badge&logo=githubpages&logoColor=f97316" alt="GitHub Pages" />
 </p>
 
 ---
